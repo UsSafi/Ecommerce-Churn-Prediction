@@ -1,6 +1,6 @@
 # Portfolio Visual Usage Guide
 
-## Newly generated visuals
+## Portfolio summary visuals
 
 - assets/project_highlights.png
   - Suitable for the project introduction.
@@ -26,7 +26,7 @@ Review privacy, source provenance, analytical partition, hypothetical assumption
 
 ## Application screenshots
 
-No application screenshots were captured in FIN-014.
+No actual application screenshots are included in this repository. The three existing graphics summarize configuration, workflow and registered model performance; they are not application screenshots. Visual inspection found no visible individual customer records or credentials. Two graphics retain private-draft publication labels. Replace these only after owner clearance, retaining the original quantitative values and limitations.
 
 Use only actual application screenshots following separate disclosure review.
 
