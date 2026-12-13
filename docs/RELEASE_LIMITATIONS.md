@@ -1,6 +1,6 @@
-# Private Release Candidate Limitations
+# Portfolio Scope and Release Limitations
 
-This package is prepared for internal review only.
+This source-code portfolio is prepared for owner review before public disclosure. It is not a standalone application.
 
 ## Excluded resources
 
@@ -27,6 +27,16 @@ This package is prepared for internal review only.
 - Financial assumptions remain hypothetical.
 - Real customer prediction remains disabled.
 - Predictive association must not be interpreted causally.
+
+## Review record — 13 December 2026
+
+- Main-branch file inventory checked: all eight redesigned pages and nine backend modules present; raw data, trained models and private communication files absent.
+- Python sources and requirements screened for common credential patterns and hardcoded Windows paths; no matches detected in the screened content. This is not a comprehensive secret scan.
+- The three summary graphics were visually inspected; no visible individual customer records or credentials were observed. Draft labels remain on two graphics.
+- Runtime configuration `reports/12_streamlit_application_development_config.json` is deliberately absent. Full execution and independent reproduction are not supported by this distribution.
+- Initial commit metadata uses a non-no-reply author address; owner must review whether disclosure is acceptable or replace the portfolio history before public release.
+- Dataset attribution is documented; project-source ownership and third-party obligations require owner confirmation. No new source-code license has been granted.
+- Actual application screenshots have not been supplied or reviewed for disclosure.
 
 ## Publication status
 
