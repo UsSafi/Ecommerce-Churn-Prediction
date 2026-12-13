@@ -2,7 +2,7 @@
 
 E-commerce Customer Churn Prediction and Intelligent Retention System
 
-> Private presentation storyline. Not approved for publication.
+> Portfolio presentation storyline. Public disclosure remains pending owner clearance.
 
 Suggested presentation length: 8–12 minutes.
 
@@ -180,7 +180,7 @@ Suggested visual: Application screenshot — not yet selected
 
 ### Speaker notes
 
-Introduce the original eight-page research interface. Any demonstration should use separately authorized fictional inputs rather than real customer records.
+Introduce the redesigned eight-page research interface and distinguish the working local project from the non-standalone source-code portfolio. Any demonstration should use separately authorized fictional inputs rather than real customer records.
 
 ## Slide 12 — Achievements and Limitations
 
