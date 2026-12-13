@@ -1,0 +1,26 @@
+# Private candidate exclusions
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+.streamlit/secrets.toml
+credentials.json
+*.pem
+*.key
+*.pfx
+*.p12
+data/
+datasets/
+models/
+reports/
+logs/
+*.joblib
+*.pkl
+*.pickle
+*.parquet
+*.xlsx
+*.zip
