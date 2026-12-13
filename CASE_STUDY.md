@@ -2,7 +2,7 @@
 
 ## Intelligent Retention System — Portfolio Case Study
 
-> Private portfolio draft. Not approved for publication.
+> Technical portfolio case study. Public disclosure remains pending owner clearance.
 
 ![Project highlights](assets/project_highlights.png)
 
@@ -20,7 +20,7 @@ The project estimates future churn risk using historical customer behavior. Risk
 
 ## 4. Data source
 
-The original project uses Online Retail II, distributed through the UCI Machine Learning Repository. Transactional records were prepared for temporal customer-level analysis. Original customer data is not distributed with this portfolio draft.
+The original project uses Online Retail II, distributed through the UCI Machine Learning Repository. Transactional records were prepared for temporal customer-level analysis. Original customer data is not distributed with this portfolio.
 
 Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D.
 
@@ -108,11 +108,11 @@ The project demonstrates multidisciplinary data science competencies across anal
 | Business analytics | Risk segmentation and retention scenario analysis |
 | Application engineering | Eight-page Streamlit research application |
 | Reproducibility | Environment documentation and verification evidence |
-| Release governance | Separate local private release candidate RC-001 |
+| Release governance | Separate source-code portfolio derived from RC-002, with redesigned application interface |
 
 ## 15. Reproducibility and release preparation
 
-The original project contains environment records, execution documentation, registered validation evidence and a bounded reproducibility assessment. A separate private source-oriented candidate was prepared without distributing original customer datasets, model binaries or complete Git history.
+The original project contains environment records, execution documentation, registered validation evidence and a bounded reproducibility assessment. The source-code portfolio includes the redesigned application interface and backend modules without distributing original customer datasets, model binaries, required runtime configuration, internal reports or complete development Git history. It is not an independently runnable application.
 
 ## 16. Limitations and responsible use
 
