@@ -1,38 +1,21 @@
-# Candidate Contents
+# Repository Contents
 
-## Included original resources
+## Application
 
-- `app/main_v11.py`
-- `app/runtime.py`
-- `app/views_compat11.py`
-- `app/views_v10_compat11.py`
-- `app/views_v2_compat11.py`
-- `app/views_v3_compat11.py`
-- `app/views_v4_compat11.py`
-- `app/views_v7_compat11.py`
-- `app/views_v8_compat11.py`
-- `app/views_v9_compat11.py`
-- `requirements.txt`
-- `src/application_data.py`
-- `src/application_financial.py`
-- `src/application_guidance.py`
-- `src/application_inference.py`
-- `src/application_input.py`
-- `src/application_model.py`
-- `src/application_prediction.py`
-- `src/application_results.py`
-- `src/application_scenarios.py`
+- `app/main_v11.py` — entry point
+- `app/runtime.py` — configuration loading
+- `app/views_compat11.py` and `app/views_v{2,3,4,7,8,9,10}_compat11.py` — compatibility modules
+- `app/ui/` — executive overview, customer analytics, model performance, explainable AI, churn prediction, risk and retention, financial scenarios, about and limitations; sidebar, theme and package initializer
+- `.streamlit/config.toml` — theme configuration
 
-## Selection coverage
+## Backend
 
-- Explicitly considered files: 20.
-- Included original files: 20.
-- Held original files: 0.
+`src/application_data.py`, `application_financial.py`, `application_guidance.py`, `application_inference.py`, `application_input.py`, `application_model.py`, `application_prediction.py`, `application_results.py`, `application_scenarios.py`.
 
-## Exclusion policy
+## Documentation and visual assets
 
-Protected artifacts, original reports, datasets, models and historical notebooks are not part of this candidate.
+The root README, case study, package overview, presentation storyline and visual usage guide describe the original project. The assets directory contains three summary graphics. The docs directory contains dataset attribution, this inventory and release limitations. The requirements file records historical dependency pins.
 
-Additional resources require separate review and approval.
+## Exclusions
 
-Detailed internal screening findings are retained in the original private development project, outside this package.
+The original datasets, notebooks, SQL scripts, model binaries, analytical reports, runtime configuration and private communications are not distributed. See [release limitations](RELEASE_LIMITATIONS.md). Public disclosure remains pending owner clearance.
