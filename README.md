@@ -4,7 +4,7 @@
 
 **End-to-end data science | Predictive analytics | Explainable AI | Business decision support**
 
-> Private portfolio draft. Public publication and production deployment have not been approved.
+> Source-code portfolio and technical case study. Public disclosure review is ongoing; this is not a standalone application or production deployment.
 
 ## Project at a glance
 
@@ -72,7 +72,7 @@ The project uses Online Retail II, a historical transactional dataset distribute
 
 The original project processes transactional information to construct customer-level temporal analytical features.
 
-Customer-level datasets are excluded from the private portfolio candidate.
+Customer-level datasets are excluded from this portfolio.
 
 ## Technology stack
 
@@ -80,12 +80,12 @@ Customer-level datasets are excluded from the private portfolio candidate.
 | --- | --- |
 | Programming | Python, SQL |
 | Data manipulation | Pandas, NumPy |
-| Statistical analysis | SciPy and descriptive statistics |
+| Statistical analysis | SciPy, Statsmodels and descriptive statistics |
 | Database | PostgreSQL, SQLAlchemy |
-| Machine learning | Scikit-learn |
+| Machine learning | Scikit-learn, XGBoost |
 | Explainable AI | SHAP, permutation importance |
 | Visualization | Matplotlib, Seaborn, Plotly |
-| Application | Streamlit |
+| Application | Streamlit, HTML, CSS |
 | Development | Jupyter Notebook, VS Code |
 | Version control | Git |
 | Documentation | Markdown, JSON, Mermaid |
@@ -224,38 +224,25 @@ The private portfolio candidate is not a complete standalone distribution. Prote
 
 ## Repository structure
 
-The following inventory describes the existing RC-001 private release candidate, not the complete development repository.
+This repository contains selected source code and documentation from the original project, including the December UI redesign.
 
 ```text
-private_release_candidate/
-  .gitignore
-  README.md
-  app/main_v11.py
-  app/runtime.py
-  app/views_compat11.py
-  app/views_v10_compat11.py
-  app/views_v2_compat11.py
-  app/views_v3_compat11.py
-  app/views_v4_compat11.py
-  app/views_v7_compat11.py
-  app/views_v8_compat11.py
-  app/views_v9_compat11.py
-  docs/CONTENTS.md
-  docs/DATASET_ATTRIBUTION.md
-  docs/RELEASE_LIMITATIONS.md
-  requirements.txt
-  src/application_data.py
-  src/application_financial.py
-  src/application_guidance.py
-  src/application_inference.py
-  src/application_input.py
-  src/application_model.py
-  src/application_prediction.py
-  src/application_results.py
-  src/application_scenarios.py
+.streamlit/   Theme configuration
+app/          Application entry point and compatibility modules
+app/ui/       Eight redesigned pages, sidebar and shared theme
+src/          Nine application backend modules
+assets/       Three conceptual and evaluation visuals
+docs/         Attribution, contents and release limitations
+README.md
+CASE_STUDY.md
+PACKAGE_OVERVIEW.md
+PRESENTATION_STORYLINE.md
+VISUAL_USAGE_GUIDE.md
+requirements.txt
+.gitignore
 ```
 
-This professional README is a proposed successor to the preliminary RC-001 README. The original candidate remains unchanged.
+See [contents](docs/CONTENTS.md) and [case study](CASE_STUDY.md). The original notebooks, SQL scripts, datasets, models, analytical reports and runtime configuration are not distributed here.
 
 ## Reproducibility
 
@@ -265,7 +252,7 @@ The historical application environment used Python 3.13.5.
 
 Reproduction requires an authorized project copy, reviewed dependencies and the correct protected artifacts.
 
-The portfolio candidate does not include the complete environment or all runtime dependencies.
+The portfolio does not include the complete environment or all runtime dependencies. In particular, the application requires `reports/12_streamlit_application_development_config.json` and additional registered artifacts, which are intentionally absent. Installing requirements alone will not launch the full application. The dependency list is a historical environment snapshot, not a validated portable installation recipe.
 
 Fresh-environment installation and full independent analytical reproduction remain uncertified.
 
@@ -299,8 +286,8 @@ Project source licensing and applicable third-party obligations remain subject t
 
 ## Project status
 
-Private portfolio preparation in progress.
+Portfolio documentation updated for release review.
 
 This document presents the original project's registered technical achievements and documented limitations.
 
-No public publication or production deployment is authorized.
+Public disclosure remains pending owner clearance. Production deployment and real customer inference are outside the release scope.
